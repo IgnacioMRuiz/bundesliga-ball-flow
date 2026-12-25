@@ -64,4 +64,4 @@ a square crossed by fewer than five movements stays empty.
 </picture>
 
 The idea of drawing possession like wind comes from [possession-flow](https://github.com/opengoalapp/football-blueprints/tree/main/possession-flow)
-by opengoalapp. The passing routes, the phases and the code are mine.
+by opengoalapp. The split by phase and by player, the passing routes and the code are mine.
